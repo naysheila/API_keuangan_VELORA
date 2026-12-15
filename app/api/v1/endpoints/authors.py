@@ -81,3 +81,4 @@ def delete_author(author_id: int, db: Session = Depends(get_db)) -> None:
             detail=f"Author with id {author_id} not found",
         )
     repo.soft_delete(db, author)
+
